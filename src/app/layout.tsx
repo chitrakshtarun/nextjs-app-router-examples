@@ -1,4 +1,5 @@
 import "@/app/globals.css";
+import { Navbar } from "@/components/navbar";
 import { ThemeProvider } from "@/providers/theme-provider";
 import type { Metadata } from "next";
 import { ReactNode } from "react";
@@ -17,7 +18,8 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          {children}
+          <Navbar />
+          <main className="p-8">{children}</main>
         </ThemeProvider>
       </body>
     </html>
